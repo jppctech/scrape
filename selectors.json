@@ -1,0 +1,27 @@
+{
+  "_comment": "Per-domain wait/extract selectors. Edit without redeploying. Keys are netloc (no scheme). The wait selector is what we hold for after domcontentloaded; if it never appears we still proceed with whatever DOM we have.",
+  "domains": {
+    "amazon.in":          { "wait": "#productTitle", "extract": "#dp-container" },
+    "www.amazon.in":      { "wait": "#productTitle", "extract": "#dp-container" },
+    "flipkart.com":       { "wait": "h1, ._6EBuvT, .VU-ZEz", "extract": "._1YokD2._3Mn1Gg, ._1AtVbE" },
+    "www.flipkart.com":   { "wait": "h1, ._6EBuvT, .VU-ZEz", "extract": "._1YokD2._3Mn1Gg, ._1AtVbE" },
+    "myntra.com":         { "wait": "h1.pdp-title, .pdp-name", "extract": ".pdp-details" },
+    "www.myntra.com":     { "wait": "h1.pdp-title, .pdp-name", "extract": ".pdp-details" },
+    "nykaa.com":          { "wait": "h1, [class*=ProductTitle]", "extract": "[class*=ProductDetails]" },
+    "www.nykaa.com":      { "wait": "h1, [class*=ProductTitle]", "extract": "[class*=ProductDetails]" },
+    "ajio.com":           { "wait": ".prod-name, h1", "extract": ".prod-container" },
+    "www.ajio.com":       { "wait": ".prod-name, h1", "extract": ".prod-container" },
+    "meesho.com":         { "wait": "h1, [data-testid=product-title]", "extract": "main" },
+    "www.meesho.com":     { "wait": "h1, [data-testid=product-title]", "extract": "main" },
+    "bigbasket.com":      { "wait": "h1, [class*=Description]", "extract": "main" },
+    "www.bigbasket.com":  { "wait": "h1, [class*=Description]", "extract": "main" },
+    "jiomart.com":        { "wait": ".product-name, h1", "extract": ".product-container, main" },
+    "www.jiomart.com":    { "wait": ".product-name, h1", "extract": ".product-container, main" },
+    "tatacliq.com":       { "wait": "[class*=ProductDetailsMainCard], h1", "extract": "main" },
+    "www.tatacliq.com":   { "wait": "[class*=ProductDetailsMainCard], h1", "extract": "main" }
+  },
+  "default": {
+    "wait": "h1, [itemprop=name], main",
+    "extract": null
+  }
+}

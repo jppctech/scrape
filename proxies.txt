@@ -1,0 +1,9 @@
+# One proxy per line. Lines starting with "#" are ignored.
+# Supported formats:
+#   http://user:pass@host:port
+#   host:port:user:pass        (Webshare default)
+#   host:port                  (no auth)
+#
+# Examples:
+# http://username:password@proxy.example.com:8080
+# 1.2.3.4:8080:myuser:mypass
